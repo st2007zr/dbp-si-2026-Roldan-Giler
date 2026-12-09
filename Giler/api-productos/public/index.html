@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Catálogo de productos</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main>
+    <h1>Catálogo de productos</h1>
+    <form id="formulario">
+      <input id="nombre" placeholder="Nombre" required>
+      <input id="precio" type="number" step="any" min="0" placeholder="Precio" required>
+      <input id="categoria" placeholder="Categoría">
+      <button type="submit">Agregar</button>
+    </form>
+    <p id="mensaje" role="alert"></p>
+    <ul id="lista"></ul>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
