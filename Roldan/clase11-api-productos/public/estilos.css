@@ -1,0 +1,14 @@
+:root { --verde:#385723; --verde-claro:#e2efda; --acento:#70ad47; --rojo:#c00000; }
+* { box-sizing:border-box; }
+body { font-family:system-ui,Segoe UI,Arial,sans-serif; background:#f4f7f2; margin:0; color:#222; }
+main { max-width:680px; margin:2rem auto; padding:0 1rem; }
+h1 { color:var(--verde); border-bottom:3px solid var(--acento); padding-bottom:.4rem; }
+form { display:flex; gap:.5rem; flex-wrap:wrap; margin:1rem 0; }
+input { flex:1 1 140px; padding:.55rem; border:1px solid #bbb; border-radius:6px; font-size:1rem; }
+button { padding:.55rem 1rem; border:0; border-radius:6px; background:var(--verde); color:#fff; font-size:1rem; cursor:pointer; }
+button:hover { background:var(--acento); }
+ul { list-style:none; padding:0; }
+li { display:flex; justify-content:space-between; align-items:center; background:#fff; border:1px solid var(--verde-claro); border-left:5px solid var(--acento); border-radius:6px; padding:.6rem .8rem; margin-bottom:.5rem; }
+li .cat { color:#666; font-size:.85rem; margin-left:.4rem; }
+li button.eliminar { background:var(--rojo); padding:.35rem .7rem; font-size:.9rem; }
+#mensaje { color:var(--rojo); min-height:1.2rem; }
